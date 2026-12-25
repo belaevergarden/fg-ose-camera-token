@@ -51,16 +51,6 @@ end
 
 `super.linkPCFields()` links `name`, `token`, and `token3Dflat`. The OSE lines that set `name` again are harmless.
 
-## Upstream
-
-The revised OSE ruleset ships inside Fantasy Grounds and its source is not in a public Git repository. SmiteWorks has no public ruleset repository, so there is no pull request to open.
-
-The ruleset author tracks this line of work on the Fantasy Grounds forum:
-
-- [OSE 2026 Thread](https://www.fantasygrounds.com/forums/showthread.php?t=88002)
-
-A report ready to paste there is in [UPSTREAM.md](UPSTREAM.md).
-
 ## License
 
 [MIT](LICENSE) for this extension.
