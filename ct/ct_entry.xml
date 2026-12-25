@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<root>
+	<!--
+		OSE ct/scripts/ct_entry.lua replaces linkPCFields and does not call super.
+		This layer runs after that script, keeps the OSE links, and adds the
+		CoreRPG token3Dflat link. The hidden <htx name="token3Dflat" /> control
+		already comes from CoreRPG ct/ct_host_entry.xml.
+	-->
+	<windowclass name="ct_entry" merge="join">
+		<script>
+			function linkPCFields()
+				if super and super.linkPCFields then
+					super.linkPCFields();
+				end
+
+				local nodeChar = link.getTargetDatabaseNode();
+				if nodeChar and token3Dflat then
+					token3Dflat.setLink(DB.createChild(nodeChar, "token3Dflat", "token"));
+				end
+			end
+		</script>
+	</windowclass>
+</root>

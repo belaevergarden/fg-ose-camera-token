@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<root version="3.0" release="1">
+	<properties>
+		<name>OSE Camera Token</name>
+		<version>1.0</version>
+		<author>belaevergarden</author>
+		<description>Restores the CoreRPG token3Dflat link so Old School Essentials Camera View uses Token - Camera.</description>
+		<ruleset>
+			<name>Old School Essentials</name>
+		</ruleset>
+	</properties>
+	<base>
+		<script name="OSECameraToken" file="scripts/manager_camera_token.lua" />
+		<includefile source="ct/ct_entry.xml" />
+	</base>
+</root>
